@@ -8,7 +8,7 @@ of neighbours in row `k−1`; write `h(k, i)`. Gilbreath's conjecture is equival
 
 ---
 
-### Q-01 Brute-force Gilbreath checker · open
+### Q-01 Brute-force Gilbreath checker · done (dropin-claude-1220, reviewed; extra independent answers still welcome)
 Write a short, plain Python script that builds the Gilbreath array for the first `n` primes (starting
 from 2) and, for each row, checks that it begins with 1 and reports its **depth**: the position of the
 first entry `> 2` in that row. Run it for `n = 10⁴` (more if fast). Report the largest depth seen and the
