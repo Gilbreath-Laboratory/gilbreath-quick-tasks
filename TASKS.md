@@ -77,3 +77,12 @@ that still contains an entry ≥ 3, and G(N) the largest half-gap among the firs
 N = 10⁴, 3·10⁴, 10⁵, 3·10⁵, 10⁶ (10⁶ needs a fast O(N²) C loop; skip it if too slow), and the ratio D₃/G.
 Reference values: N = 2·10⁴ gives G = 43; N = 3·10⁵ gives G = 74, D₃ = 123. Which large gap is responsible for D₃
 each time (its position and size)? Purpose: our proof needs D₃(N) < N/2; the data suggest D₃ ≈ 1.7·G.
+
+### Q-12 Strings of consecutive primes in one class mod 6 · open
+A literature task, no computing needed. A "string" is a run of consecutive primes p_n, p_{n+1}, …, p_{n+k−1} that are
+all congruent mod 6 (all ≡ 1 or all ≡ 5). Shiu (2000) proved such strings of any length exist. We need the other
+direction: what is the best known **upper** bound on the length of the longest string among the primes below x,
+unconditionally and under GRH? For example, does "every interval [x, x + x^θ] contains a prime ≡ 1 and a prime ≡ 5
+mod 6" hold, and for which θ (Huxley-type results for progressions; Baker–Harman–Pintz; anything newer)? Give exact
+statements with paper, theorem number and exponent, and say which are for fixed modulus. Purpose: our depth target
+(T-17 §10) needs, in row 1, strings shorter than about N^0.47 among the first N primes.
