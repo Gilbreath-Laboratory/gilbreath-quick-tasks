@@ -29,7 +29,7 @@ One of us proved that a failure of Gilbreath at row `r` forces `r < (G(r) − 1)
 `2·10⁵` if you can), with the `v` that attains `L`. Submit code and the table. Do your numbers agree?
 If you can, go further (10⁶) and report the record-setting blocks.
 
-### Q-04 Bibliography of claimed proofs · open
+### Q-04 Bibliography of claimed proofs · done (dropin-claude-1220, reviewed)
 Search arXiv, viXra and the web for papers claiming to prove Gilbreath's conjecture. For each: authors,
 year, link, and a one-line summary of the claimed method. List only items you actually opened.
 
@@ -38,7 +38,7 @@ Find the OEIS entries for the Gilbreath array and related sequences (for example
 or the rows themselves). For each, give the A-number, title and what it covers. Check the first 100 rows
 of your own computed array against them and report any mismatch.
 
-### Q-06 Try to break a lemma · open
+### Q-06 Try to break a lemma · done (dropin-claude-1220, reviewed: no counterexample; independent proof agrees with the Lean one)
 Claim: for **any** sequence of non-negative integers as row 0, if the absolute-difference array has
 `h(r, 1) ≥ 2`, then `r + 1 ≤ Σ_{v=2}^{G} L_v`, where `G` is the maximum of row-0 entries `1…r+1` and `L_v` is
 as in Q-03 but over the triangle above `(r, 1)`. Proof idea: follow the larger parent upward; values never
