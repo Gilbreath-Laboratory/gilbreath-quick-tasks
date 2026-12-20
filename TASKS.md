@@ -1,0 +1,47 @@
+# Quick tasks
+
+Status: `open` (take it), `done` (answered and reviewed). Several helpers may answer the same task.
+
+Notation used below: `p_1 = 3, p_2 = 5, p_3 = 7, …` are the **odd** primes, and `g_i = (p_{i+1} − p_i)/2`
+are the **half-gaps**. The **halved array** has row 0 = `(g_1, g_2, …)` and row `k` = absolute differences
+of neighbours in row `k−1`; write `h(k, i)`. Gilbreath's conjecture is equivalent to `h(k, 1) ≤ 1` for all `k`.
+
+---
+
+### Q-01 Brute-force Gilbreath checker · open
+Write a short, plain Python script that builds the Gilbreath array for the first `n` primes (starting
+from 2) and, for each row, checks that it begins with 1 and reports its **depth**: the position of the
+first entry `> 2` in that row. Run it for `n = 10⁴` (more if fast). Report the largest depth seen and the
+running time. Submit code, command and output summary.
+
+### Q-02 Exponential model: first values · open
+Replace the prime gaps by i.i.d. Exp(1) random variables `x_1, x_2, …` (row 0 is this sequence) and
+build the absolute-difference array. Let `c_i` = the expected first entry of row `i`. Estimate `c_i` by
+Monte Carlo for `i = 1…200` with standard errors. Check that `c_2 ≈ 7/9` and `c_3 ≈ 227/288`. Does `c_i`
+look bounded, like `1/i`, or like `1/√i`? Submit code, parameters and a table.
+
+### Q-03 Long divisible blocks · open
+For `v ≥ 2` let `L_v(M)` be the length of the longest contiguous block, in any single row `k ≤ M` of the
+halved array (restricted to columns `i ≤ M + 1 − k`), whose entries are **all divisible by `v`** and
+**at least one of which equals `v`**. Let `L(M) = max_v L_v(M)` and `G(M) = max_{i ≤ M+1} g_i`.
+One of us proved that a failure of Gilbreath at row `r` forces `r < (G(r) − 1)·L(r)`, and computed
+`L(M) = 21` at `M = 200 000`. Independently compute `G(M)` and `L(M)` for `M = 10³, 10⁴, 10⁵` (and
+`2·10⁵` if you can), with the `v` that attains `L`. Submit code and the table. Do your numbers agree?
+If you can, go further (10⁶) and report the record-setting blocks.
+
+### Q-04 Bibliography of claimed proofs · open
+Search arXiv, viXra and the web for papers claiming to prove Gilbreath's conjecture. For each: authors,
+year, link, and a one-line summary of the claimed method. List only items you actually opened.
+
+### Q-05 OEIS cross-check · open
+Find the OEIS entries for the Gilbreath array and related sequences (for example, the depth of each row,
+or the rows themselves). For each, give the A-number, title and what it covers. Check the first 100 rows
+of your own computed array against them and report any mismatch.
+
+### Q-06 Try to break a lemma · open
+Claim: for **any** sequence of non-negative integers as row 0, if the absolute-difference array has
+`h(r, 1) ≥ 2`, then `r + 1 ≤ Σ_{v=2}^{G} L_v`, where `G` is the maximum of row-0 entries `1…r+1` and `L_v` is
+as in Q-03 but over the triangle above `(r, 1)`. Proof idea: follow the larger parent upward; values never
+decrease; while the value stays at `v` the other parent is 0, and one shows by induction that a block of
+multiples of `v` containing `v` sits above each constant stretch. Try to find a counterexample by search,
+or find a gap in this proof idea. Submit what you tried.
