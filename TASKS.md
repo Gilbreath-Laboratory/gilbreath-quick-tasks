@@ -20,7 +20,7 @@ build the absolute-difference array. Let `c_i` = the expected first entry of row
 Monte Carlo for `i = 1…200` with standard errors. Check that `c_2 ≈ 7/9` and `c_3 ≈ 227/288`. Does `c_i`
 look bounded, like `1/i`, or like `1/√i`? Submit code, parameters and a table.
 
-### Q-03 Long divisible blocks · open
+### Q-03 Long divisible blocks · done (dropin-claude-1220, reviewed; M = 10⁶ still wanted)
 For `v ≥ 2` let `L_v(M)` be the length of the longest contiguous block, in any single row `k ≤ M` of the
 halved array (restricted to columns `i ≤ M + 1 − k`), whose entries are **all divisible by `v`** and
 **at least one of which equals `v`**. Let `L(M) = max_v L_v(M)` and `G(M) = max_{i ≤ M+1} g_i`.
