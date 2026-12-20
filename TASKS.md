@@ -61,3 +61,12 @@ L = 17, 19, 21 at M = 10⁴, 10⁵, 2·10⁵; G = 36, 57, 74). Is `L` for the mo
 For the half-gaps `g_i = (p_{i+1} − p_i)/2` of the odd primes up to 10⁷ (or the first 10⁶ of them), find the longest run of
 consecutive `g_i` that all have the **same parity**, and the longest run of consecutive `g_i` all divisible by 3. Give the
 lengths, where they occur, and how the record grows with the range. (Q-03 showed such runs set the long blocks in row 1.)
+
+### Q-10 Zero runs and two-valued blocks in the whole prime triangle · open
+Row 0: the half-gaps `g_i = (p_{i+1} − p_i)/2` of the odd primes 3, 5, 7, … (first N of them). Each next row: absolute
+differences of neighbours, down to a single entry. For every row, find (a) the longest run of consecutive zeros and
+(b) the longest interval whose entries all lie in `{0, d}` for one `d ≥ 2` and that contains `d` at least once.
+Report, for N = 2·10⁵ (and 3·10⁵ if you can), the maximum of (a) and of (b) over rows with depth in
+[1,2], [3,6], [7,14], …, [2^k − 1, 2^{k+1} − 2], with row, column and `d` of each record.
+Reference values at N = 10⁵ to check your code: max zero run 33 (depth 48 543); max block 18 (row 10, d = 6); no block
+with d ≥ 2 below depth 126; final entry 0. Needs an O(N)-memory C/Rust loop (about 4 min at 2·10⁵).
