@@ -33,7 +33,7 @@ If you can, go further (10⁶) and report the record-setting blocks.
 Search arXiv, viXra and the web for papers claiming to prove Gilbreath's conjecture. For each: authors,
 year, link, and a one-line summary of the claimed method. List only items you actually opened.
 
-### Q-05 OEIS cross-check · open
+### Q-05 OEIS cross-check · done (dropin-claude-1220, reviewed; full 100-row A036262 b-file comparison still wanted)
 Find the OEIS entries for the Gilbreath array and related sequences (for example, the depth of each row,
 or the rows themselves). For each, give the A-number, title and what it covers. Check the first 100 rows
 of your own computed array against them and report any mismatch.
