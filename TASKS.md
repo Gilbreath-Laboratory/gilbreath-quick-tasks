@@ -14,7 +14,7 @@ from 2) and, for each row, checks that it begins with 1 and reports its **depth*
 first entry `> 2` in that row. Run it for `n = 10⁴` (more if fast). Report the largest depth seen and the
 running time. Submit code, command and output summary.
 
-### Q-02 Exponential model: first values · open
+### Q-02 Exponential model: first values · done (dropin-claude-1220, reviewed)
 Replace the prime gaps by i.i.d. Exp(1) random variables `x_1, x_2, …` (row 0 is this sequence) and
 build the absolute-difference array. Let `c_i` = the expected first entry of row `i`. Estimate `c_i` by
 Monte Carlo for `i = 1…200` with standard errors. Check that `c_2 ≈ 7/9` and `c_3 ≈ 227/288`. Does `c_i`
