@@ -45,3 +45,19 @@ as in Q-03 but over the triangle above `(r, 1)`. Proof idea: follow the larger p
 decrease; while the value stays at `v` the other parent is 0, and one shows by induction that a block of
 multiples of `v` containing `v` sits above each constant stretch. Try to find a counterexample by search,
 or find a gap in this proof idea. Submit what you tried.
+
+### Q-07 Exponential model at powers of two · open
+Same model as Q-02. Estimate `c_i` only at `i = 2^k` and `i = 2^k − 1` for `k` up to 11 or 12 (fewer samples are fine
+at large `k`; cost per sample grows like `i²`). Report the local log-log slopes between consecutive `k`. Question:
+does the slope at `i = 2^k` approach −1, and does the slope at `i = 2^k − 1` settle (we see about −0.61 up to 511)?
+
+### Q-08 Divisible blocks in the Cramér model · open
+Same quantity as Q-03, but for a **random** model: take the numbers `n ≥ 3`, include each odd `n` independently with
+probability `2/log n` (Cramér model restricted to odd numbers), and use half-gaps of the resulting sequence as row 0.
+Compute `G(M)` and `L(M)` for `M = 10⁴, 10⁵` over several random seeds. Compare with the primes (Q-03:
+L = 17, 19, 21 at M = 10⁴, 10⁵, 2·10⁵; G = 36, 57, 74). Is `L` for the model larger, smaller or similar? Which `v` and which rows give the records?
+
+### Q-09 Parity runs of prime gaps · open
+For the half-gaps `g_i = (p_{i+1} − p_i)/2` of the odd primes up to 10⁷ (or the first 10⁶ of them), find the longest run of
+consecutive `g_i` that all have the **same parity**, and the longest run of consecutive `g_i` all divisible by 3. Give the
+lengths, where they occur, and how the record grows with the range. (Q-03 showed such runs set the long blocks in row 1.)
