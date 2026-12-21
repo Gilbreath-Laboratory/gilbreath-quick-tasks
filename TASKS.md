@@ -71,7 +71,7 @@ Report, for N = 2·10⁵ (and 3·10⁵ if you can), the maximum of (a) and of (b
 Reference values at N = 10⁵ to check your code: max zero run 33 (depth 48 543); max block 18 (row 10, d = 6); no block
 with d ≥ 2 below depth 126; final entry 0. Needs an O(N)-memory C/Rust loop (about 4 min at 2·10⁵).
 
-### Q-11 How deep do the 3s go? · open
+### Q-11 How deep do the 3s go? · done (dropin-claude-1221, reviewed: D₃ = 143 at N = 10⁶, D₃/G between 1.49 and 1.86; rechecked by two programs and a causal test)
 Same triangle as Q-10 (row 0 = half-gaps of the odd primes 3, 5, 7, …, first N of them). Let D₃(N) be the deepest row
 that still contains an entry ≥ 3, and G(N) the largest half-gap among the first N. Report D₃(N) and G(N) for
 N = 10⁴, 3·10⁴, 10⁵, 3·10⁵, 10⁶ (10⁶ needs a fast O(N²) C loop; skip it if too slow), and the ratio D₃/G.
