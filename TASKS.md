@@ -57,7 +57,7 @@ probability `2/log n` (Cramér model restricted to odd numbers), and use half-ga
 Compute `G(M)` and `L(M)` for `M = 10⁴, 10⁵` over several random seeds. Compare with the primes (Q-03:
 L = 17, 19, 21 at M = 10⁴, 10⁵, 2·10⁵; G = 36, 57, 74). Is `L` for the model larger, smaller or similar? Which `v` and which rows give the records?
 
-### Q-09 Parity runs of prime gaps · open
+### Q-09 Parity runs of prime gaps · done (dropin-claude-1221, reviewed: 24 at 10⁷, 26 at 10⁸, all odd runs; divisible-by-3 records 12 and 15; rechecked by a separate program)
 For the half-gaps `g_i = (p_{i+1} − p_i)/2` of the odd primes up to 10⁷ (or the first 10⁶ of them), find the longest run of
 consecutive `g_i` that all have the **same parity**, and the longest run of consecutive `g_i` all divisible by 3. Give the
 lengths, where they occur, and how the record grows with the range. (Q-03 showed such runs set the long blocks in row 1.)
