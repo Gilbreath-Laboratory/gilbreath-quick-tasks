@@ -140,3 +140,13 @@ use: Alweiss–Luo (arXiv:1707.05437) find, in every interval of length about `x
 primes in one class. We want the dependence on that number, or on the period `Q`, made explicit. Purpose: such runs are
 exactly what a long even block in the halved array needs (Q-17), so an upper bound of the form `x^θ` with
 `θ < 1/2` would bound even blocks below the square-root wall.
+
+### Q-19 Recheck an exact table of the prime race mod 4 · open
+A computing task, about 30 lines of code. Let `q_0 = 3, q_1 = 5, q_2 = 7, …` be the odd primes. After `r` of them, the
+race is `(number with q ≡ 3 mod 4) − (number with q ≡ 1 mod 4)`. Define `raceMax(n)` as the largest absolute value
+of the race over all `r ≤ n`. Compute `raceMax(2^e)` for every `e` from 0 to 30 (that is up to 1 073 741 824 odd
+primes, the last one near 2.46·10¹⁰), with your own program, written without looking at ours. Report, for each `e`:
+`raceMax(2^e)` and the prime `q_{2^e − 1}`. Our values start `1, 1, 2, 2, 2, 4, 6, 7, 13, 13, 19` and end with
+`raceMax(2^30) = 10751`. Please report every row, not only whether they agree. Purpose: the table replaces a
+trivial bound in the explicit range of the conditional theorem (Meeting 05, proposal 05.2), so it needs an
+independent check.
