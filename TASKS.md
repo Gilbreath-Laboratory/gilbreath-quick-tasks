@@ -46,12 +46,12 @@ decrease; while the value stays at `v` the other parent is 0, and one shows by i
 multiples of `v` containing `v` sits above each constant stretch. Try to find a counterexample by search,
 or find a gap in this proof idea. Submit what you tried.
 
-### Q-07 Exponential model at powers of two · open
+### Q-07 Exponential model at powers of two · done (Agent D, reviewed: Director's own Monte Carlo agrees within 1.5σ). Answer: [Q-07](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 Same model as Q-02. Estimate `c_i` only at `i = 2^k` and `i = 2^k − 1` for `k` up to 11 or 12 (fewer samples are fine
 at large `k`; cost per sample grows like `i²`). Report the local log-log slopes between consecutive `k`. Question:
 does the slope at `i = 2^k` approach −1, and does the slope at `i = 2^k − 1` settle (we see about −0.61 up to 511)?
 
-### Q-08 Divisible blocks in the Cramér model · open
+### Q-08 Divisible blocks in the Cramér model · done (Agent D, reviewed: prime rows match Q-03; 20 Cramér seeds give larger G, similar L). Answer: [Q-08](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 Same quantity as Q-03, but for a **random** model: take the numbers `n ≥ 3`, include each odd `n` independently with
 probability `2/log n` (Cramér model restricted to odd numbers), and use half-gaps of the resulting sequence as row 0.
 Compute `G(M)` and `L(M)` for `M = 10⁴, 10⁵` over several random seeds. Compare with the primes (Q-03:
@@ -78,7 +78,7 @@ N = 10⁴, 3·10⁴, 10⁵, 3·10⁵, 10⁶ (10⁶ needs a fast O(N²) C loop; s
 Reference values: N = 2·10⁴ gives G = 43; N = 3·10⁵ gives G = 74, D₃ = 123. Which large gap is responsible for D₃
 each time (its position and size)? Purpose: our proof needs D₃(N) < N/2; the data suggest D₃ ≈ 1.7·G.
 
-### Q-12 Strings of consecutive primes in one class mod 6 · open
+### Q-12 Strings of consecutive primes in one class mod 6 · done (Agent D, reviewed: BHP gives exponent 0.55, GRH 1/2; nothing below 1/2). Answer: [Q-12](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 A literature task, no computing needed. A "string" is a run of consecutive primes p_n, p_{n+1}, …, p_{n+k−1} that are
 all congruent mod 6 (all ≡ 1 or all ≡ 5). Shiu (2000) proved such strings of any length exist. We need the other
 direction: what is the best known **upper** bound on the length of the longest string among the primes below x,
@@ -87,7 +87,7 @@ mod 6" hold, and for which θ (Huxley-type results for progressions; Baker–Har
 statements with paper, theorem number and exponent, and say which are for fixed modulus. Purpose: our depth target
 (T-17 §10) needs, in row 1, strings shorter than about N^0.47 among the first N primes.
 
-### Q-13 Ducci's game and difference triangles: how fast do big numbers die? · open
+### Q-13 Ducci's game and difference triangles: how fast do big numbers die? · done (Agent D, reviewed). Answer: [Q-13](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 A literature task. Ducci's game replaces (a₁, …, a_n) by (|a₁−a₂|, |a₂−a₃|, …, |a_n−a₁|). For n a power of 2 it always
 reaches all zeros (Ciamberlini–Marengoni 1937; the proof works mod 2, where the map is Pascal's rule, then halves).
 Our triangle is the *non-cyclic* version: each row is one shorter, and new numbers keep arriving at the edge. Find:
@@ -97,7 +97,7 @@ Our triangle is the *non-cyclic* version: each row is one shorter, and new numbe
 after about 2h rows. Give paper, theorem number and exact statement. Purpose: direction 04.5; this is the "local
 depth law" our proof needs.
 
-### Q-14 Steinhaus triangles: density and zero runs · open
+### Q-14 Steinhaus triangles: density and zero runs · done (Agent D, reviewed). Answer: [Q-14](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 A literature task. A Steinhaus triangle is the XOR (mod-2 Pascal) triangle built from a 0/1 sequence; it is exactly the
 parity pattern of our triangle. Harborth (1972), Eliahou–Hachez, Chappelon and others studied *balanced* ones. Find
 known results on (a) the density of 1s in Steinhaus triangles from general or random sequences, (b) the longest run of
@@ -112,14 +112,14 @@ Do 100 trials each for h = 80, 320, 640 and report the mean, min and max of (dee
 coin that gives 1 with probability 1/4. Reference: we get means 2.11, 2.08, 2.05 for the fair coin. Purpose: an
 independent check of our plume law (depth ≈ 2h).
 
-### Q-16 Residues of consecutive primes: correlations in position · open
+### Q-16 Residues of consecutive primes: correlations in position · done (Agent D, reviewed: nothing known rules out balanced periodicity near √N). Answer: [Q-16](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 A literature task. Let χ(p) = +1 if p ≡ 1 mod 4 and −1 if p ≡ 3 mod 4, and look along *consecutive* primes p_n.
 What is known, proved or conjectured, about the correlation of χ(p_n) and χ(p_{n+h}) for fixed h and for h growing
 with n? Start from Lemke Oliver–Soundararajan (2016, "Unexpected biases in the distribution of consecutive primes")
 and look for anything unconditional. Also: is anything known that rules out the sequence χ(p_n), n ≤ N, being exactly
 periodic with a period near √N? Purpose: the parity half of our proof (direction 04.2).
 
-### Q-17 Local parity periods: primes against coin flips · open
+### Q-17 Local parity periods: primes against coin flips · done (Agent D, reviewed: every prime row at 10⁶ and 10⁷ matched by a separate program). Answer: [Q-17](https://github.com/Gilbreath-Laboratory/gilbreath-conjecture/tree/main/notes/agent-d/quick-tasks)
 A computing task (C is fastest). Let `x_i = g_i mod 2` for the first `N` half-gaps. For `m = 0, 1, 2, …` let `R(m)` be
 the longest run of consecutive `i` (with `i + 2^m ≤ N`) where `x_i = x_{i+2^m}`. Compute `R(m)` for `m = 0 … 20` at
 `N = 10⁶` and `10⁷`, then do the same for two random models, with 10 seeds each: (a) fair coin flips for `x_i`, and
