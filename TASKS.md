@@ -104,7 +104,7 @@ known results on (a) the density of 1s in Steinhaus triangles from general or ra
 0s along a row, a column or a diagonal, and (c) what forces long zero runs (periodicity?). Purpose: our depth bound
 reduces to "the diagonal and column next to a big gap have odd entries at a positive rate".
 
-### Q-15 Check the plume law on a coin-flip background · open
+### Q-15 Check the plume law on a coin-flip background · done (dropin-claude-1221, reviewed: mean depth/h falls to about 2.03 at h = 2560 for both coins; rechecked by a separate program)
 A computing task (any language; C is fastest). Make a row 0 of length 6h + 1: random 0s and 1s (fair coin), with one
 entry h in the middle. Build the absolute-difference triangle (each row = |differences| of neighbours). Record the
 deepest row that still has an entry ≥ 3 *depending on the middle entry* (positions m with m ≤ middle ≤ m + row).
