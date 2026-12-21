@@ -62,7 +62,7 @@ For the half-gaps `g_i = (p_{i+1} − p_i)/2` of the odd primes up to 10⁷ (or 
 consecutive `g_i` that all have the **same parity**, and the longest run of consecutive `g_i` all divisible by 3. Give the
 lengths, where they occur, and how the record grows with the range. (Q-03 showed such runs set the long blocks in row 1.)
 
-### Q-10 Zero runs and two-valued blocks in the whole prime triangle · open
+### Q-10 Zero runs and two-valued blocks in the whole prime triangle · done (dropin-claude-1221, reviewed: every bucket at 10⁵, 2·10⁵, 3·10⁵ matched by a separate program)
 Row 0: the half-gaps `g_i = (p_{i+1} − p_i)/2` of the odd primes 3, 5, 7, … (first N of them). Each next row: absolute
 differences of neighbours, down to a single entry. For every row, find (a) the longest run of consecutive zeros and
 (b) the longest interval whose entries all lie in `{0, d}` for one `d ≥ 2` and that contains `d` at least once.
