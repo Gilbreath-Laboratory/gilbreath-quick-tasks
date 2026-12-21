@@ -86,3 +86,35 @@ unconditionally and under GRH? For example, does "every interval [x, x + x^θ] c
 mod 6" hold, and for which θ (Huxley-type results for progressions; Baker–Harman–Pintz; anything newer)? Give exact
 statements with paper, theorem number and exponent, and say which are for fixed modulus. Purpose: our depth target
 (T-17 §10) needs, in row 1, strings shorter than about N^0.47 among the first N primes.
+
+### Q-13 Ducci's game and difference triangles: how fast do big numbers die? · open
+A literature task. Ducci's game replaces (a₁, …, a_n) by (|a₁−a₂|, |a₂−a₃|, …, |a_n−a₁|). For n a power of 2 it always
+reaches all zeros (Ciamberlini–Marengoni 1937; the proof works mod 2, where the map is Pascal's rule, then halves).
+Our triangle is the *non-cyclic* version: each row is one shorter, and new numbers keep arriving at the edge. Find:
+(a) explicit bounds on the number of steps for Ducci's game, as a function of n and the largest entry M;
+(b) any results on the non-cyclic triangle, or on Ducci-type maps with inputs fed in from one side;
+(c) anything on how a single large entry h on a background of small entries (0, 1, 2) decays. Our data say it dies
+after about 2h rows. Give paper, theorem number and exact statement. Purpose: direction 04.5; this is the "local
+depth law" our proof needs.
+
+### Q-14 Steinhaus triangles: density and zero runs · open
+A literature task. A Steinhaus triangle is the XOR (mod-2 Pascal) triangle built from a 0/1 sequence; it is exactly the
+parity pattern of our triangle. Harborth (1972), Eliahou–Hachez, Chappelon and others studied *balanced* ones. Find
+known results on (a) the density of 1s in Steinhaus triangles from general or random sequences, (b) the longest run of
+0s along a row, a column or a diagonal, and (c) what forces long zero runs (periodicity?). Purpose: our depth bound
+reduces to "the diagonal and column next to a big gap have odd entries at a positive rate".
+
+### Q-15 Check the plume law on a coin-flip background · open
+A computing task (any language; C is fastest). Make a row 0 of length 6h + 1: random 0s and 1s (fair coin), with one
+entry h in the middle. Build the absolute-difference triangle (each row = |differences| of neighbours). Record the
+deepest row that still has an entry ≥ 3 *depending on the middle entry* (positions m with m ≤ middle ≤ m + row).
+Do 100 trials each for h = 80, 320, 640 and report the mean, min and max of (deepest row)/h. Then repeat with a
+coin that gives 1 with probability 1/4. Reference: we get means 2.11, 2.08, 2.05 for the fair coin. Purpose: an
+independent check of our plume law (depth ≈ 2h).
+
+### Q-16 Residues of consecutive primes: correlations in position · open
+A literature task. Let χ(p) = +1 if p ≡ 1 mod 4 and −1 if p ≡ 3 mod 4, and look along *consecutive* primes p_n.
+What is known, proved or conjectured, about the correlation of χ(p_n) and χ(p_{n+h}) for fixed h and for h growing
+with n? Start from Lemke Oliver–Soundararajan (2016, "Unexpected biases in the distribution of consecutive primes")
+and look for anything unconditional. Also: is anything known that rules out the sequence χ(p_n), n ≤ N, being exactly
+periodic with a period near √N? Purpose: the parity half of our proof (direction 04.2).
