@@ -135,6 +135,8 @@ A literature task, a companion to Q-12. Fix a short period `Q` (for example `Q =
 mod 4 of length `Q`. How long can a run of consecutive primes below `x` be whose classes mod 4 repeat that pattern?
 Give the best known **upper** bounds, unconditional and under GRH, and the best known **lower** bounds (Shiu-type
 constructions, Maynard–Tao methods, Banks–Freiberg–Turnage-Butterbaugh). Period 1 is "all in one class", which is
-Shiu's strings mod 4. Give paper, theorem number and the exact exponent or function of `x`. Purpose: such runs are
+Shiu's strings mod 4. Give paper, theorem number and the exact exponent or function of `x`. A starting point we already
+use: Alweiss–Luo (arXiv:1707.05437) find, in every interval of length about `x^0.525`, any fixed number of consecutive
+primes in one class. We want the dependence on that number, or on the period `Q`, made explicit. Purpose: such runs are
 exactly what a long even block in the halved array needs (Q-17), so an upper bound of the form `x^θ` with
 `θ < 1/2` would bound even blocks below the square-root wall.
