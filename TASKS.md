@@ -118,3 +118,23 @@ What is known, proved or conjectured, about the correlation of χ(p_n) and χ(p_
 with n? Start from Lemke Oliver–Soundararajan (2016, "Unexpected biases in the distribution of consecutive primes")
 and look for anything unconditional. Also: is anything known that rules out the sequence χ(p_n), n ≤ N, being exactly
 periodic with a period near √N? Purpose: the parity half of our proof (direction 04.2).
+
+### Q-17 Local parity periods: primes against coin flips · open
+A computing task (C is fastest). Let `x_i = g_i mod 2` for the first `N` half-gaps. For `m = 0, 1, 2, …` let `R(m)` be
+the longest run of consecutive `i` (with `i + 2^m ≤ N`) where `x_i = x_{i+2^m}`. Compute `R(m)` for `m = 0 … 20` at
+`N = 10⁶` and `10⁷`, then do the same for two random models, with 10 seeds each: (a) fair coin flips for `x_i`, and
+(b) the Cramér model of Q-08 (keep each odd `n ≥ 3` with probability `2/log n`, take half-gaps, then parities). Report
+the mean and spread of `R(m)` for each model, next to the primes. Reference values for the primes at `N = 10⁶` (our
+`compute/parity/localperiod.c`): `R(0) = 23` from `i = 423097`, `R(3) = 24` from `i = 371774`, `R(7) = 29` from
+`i = 52087`, `R(10) = 20`. Question: are the primes' `R(m)` the same size as the models', or longer for some `m`?
+Purpose: in the halved array, row `t` mod 2 is `(1+S)^t` of row 0, so a run of `h` even entries in row `t` forces
+`R(m) ≥ h + t − 2^m` whenever `2^m ≥ t`. Short local periods mean short even blocks (direction 04.3).
+
+### Q-18 Strings of consecutive primes with a periodic pattern mod 4 · open
+A literature task, a companion to Q-12. Fix a short period `Q` (for example `Q = 2, 4, 8`) and a pattern of classes
+mod 4 of length `Q`. How long can a run of consecutive primes below `x` be whose classes mod 4 repeat that pattern?
+Give the best known **upper** bounds, unconditional and under GRH, and the best known **lower** bounds (Shiu-type
+constructions, Maynard–Tao methods, Banks–Freiberg–Turnage-Butterbaugh). Period 1 is "all in one class", which is
+Shiu's strings mod 4. Give paper, theorem number and the exact exponent or function of `x`. Purpose: such runs are
+exactly what a long even block in the halved array needs (Q-17), so an upper bound of the form `x^θ` with
+`θ < 1/2` would bound even blocks below the square-root wall.
